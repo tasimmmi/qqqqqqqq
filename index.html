@@ -1,0 +1,292 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мой сайт</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f7f8fc;
+            color: #25283d;
+            line-height: 1.6;
+        }
+
+        /* Шапка */
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 8%;
+            background: white;
+            position: sticky;
+            top: 0;
+            z-index: 10;
+            box-shadow: 0 2px 15px #0000000a;
+        }
+
+        .logo {
+            font-size: 25px;
+            font-weight: bold;
+            color: #6956d9;
+        }
+
+        nav {
+            display: flex;
+            gap: 30px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #444;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #6956d9;
+        }
+
+        /* Главный экран */
+        .hero {
+            min-height: 600px;
+            padding: 100px 8%;
+            display: flex;
+            align-items: center;
+            background: linear-gradient(135deg, #eeeaff, #f8f8ff);
+        }
+
+        .hero-content {
+            max-width: 650px;
+        }
+
+        .hero h1 {
+            font-size: clamp(38px, 6vw, 65px);
+            line-height: 1.15;
+            margin-bottom: 25px;
+        }
+
+        .hero h1 span {
+            color: #6956d9;
+        }
+
+        .hero p {
+            font-size: 19px;
+            color: #666;
+            margin-bottom: 35px;
+        }
+
+        .button {
+            display: inline-block;
+            background: #6956d9;
+            color: white;
+            padding: 15px 32px;
+            border-radius: 12px;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        .button:hover {
+            background: #5140b8;
+            transform: translateY(-3px);
+        }
+
+        /* Общие секции */
+        section {
+            padding: 90px 8%;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 36px;
+            margin-bottom: 45px;
+        }
+
+        /* О нас */
+        .about {
+            text-align: center;
+            max-width: 800px;
+            margin: auto;
+        }
+
+        .about p {
+            color: #666;
+            font-size: 18px;
+        }
+
+        /* Карточки */
+        .features {
+            background: white;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+        }
+
+        .card {
+            padding: 35px;
+            border-radius: 18px;
+            background: #f7f6ff;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 12px 30px #6956d91c;
+        }
+
+        .card .icon {
+            font-size: 38px;
+            margin-bottom: 15px;
+        }
+
+        .card h3 {
+            font-size: 21px;
+            margin-bottom: 12px;
+        }
+
+        .card p {
+            color: #777;
+        }
+
+        /* Контакты */
+        .contacts {
+            text-align: center;
+            background: #eeeaff;
+        }
+
+        .contacts p {
+            margin-bottom: 25px;
+            color: #666;
+        }
+
+        /* Подвал */
+        footer {
+            background: #25283d;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        /* Адаптация для телефона */
+        @media (max-width: 768px) {
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav {
+                gap: 15px;
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+
+            .hero {
+                min-height: 450px;
+                padding: 70px 7%;
+            }
+
+            .cards {
+                grid-template-columns: 1fr;
+            }
+
+            section {
+                padding: 65px 7%;
+            }
+
+            .section-title {
+                font-size: 29px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">MY SITE</div>
+
+        <nav>
+            <a href="#home">Главная</a>
+            <a href="#about">О нас</a>
+            <a href="#features">Преимущества</a>
+            <a href="#contacts">Контакты</a>
+        </nav>
+    </header>
+
+    <main>
+        <div class="hero" id="home">
+            <div class="hero-content">
+                <h1>Создаём <span>что-то особенное</span></h1>
+                <p>
+                    Добро пожаловать на наш сайт!
+                    Здесь вы можете рассказать о своей идее,
+                    проекте или компании.
+                </p>
+                <a href="#about" class="button">Узнать больше</a>
+            </div>
+        </div>
+
+        <section id="about">
+            <div class="about">
+                <h2 class="section-title">О нашем проекте</h2>
+                <p>
+                    Это место для рассказа о вашей деятельности.
+                    Добавьте сюда информацию о компании, услугах,
+                    команде или интересной идее.
+                </p>
+            </div>
+        </section>
+
+        <section class="features" id="features">
+            <h2 class="section-title">Наши преимущества</h2>
+
+            <div class="cards">
+                <div class="card">
+                    <div class="icon">🚀</div>
+                    <h3>Современность</h3>
+                    <p>Используем современные подходы и технологии.</p>
+                </div>
+
+                <div class="card">
+                    <div class="icon">💡</div>
+                    <h3>Новые идеи</h3>
+                    <p>Находим интересные решения для любых задач.</p>
+                </div>
+
+                <div class="card">
+                    <div class="icon">⭐</div>
+                    <h3>Качество</h3>
+                    <p>Уделяем внимание каждой детали нашей работы.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="contacts" id="contacts">
+            <h2 class="section-title">Свяжитесь с нами</h2>
+            <p>Будем рады ответить на ваши вопросы!</p>
+            <a href="mailto:example@mail.com" class="button">
+                Написать нам
+            </a>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 MY SITE. Все права защищены.</p>
+    </footer>
+
+</body>
+</html>
